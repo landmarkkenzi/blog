@@ -1,11 +1,11 @@
 
-
-<div class="bggle--youtube-container" style="position:relative; padding-bottom:0; height:auto;">
-  <video class="bggle--youtube-video"
-         src="https://cdn.shopify.com/videos/c/o/v/6422510d15674945971bcb7724071507.mp4"
-         controls
-         playsinline
-         preload="metadata"
-         style="position:static; width:100%; height:auto; display:block;">
-  </video>
+<div id="1796654618039" class="bggle_video bggle--block flex jc--flex-start text__center margin_vertical--medium margin-top_none" section-id="1796654618039">
+  <div class="lp-video-wrap">
+    <video class="lp-video"
+           src="https://cdn.shopify.com/videos/c/o/v/6422510d15674945971bcb7724071507.mp4"
+           controls
+           playsinline
+           preload="metadata">
+    </video>
+  </div>
 </div>
