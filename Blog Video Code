@@ -1,0 +1,11 @@
+
+
+<div class="bggle--youtube-container" style="position:relative; padding-bottom:0; height:auto;">
+  <video class="bggle--youtube-video"
+         src="https://cdn.shopify.com/videos/c/o/v/6422510d15674945971bcb7724071507.mp4"
+         controls
+         playsinline
+         preload="metadata"
+         style="position:static; width:100%; height:auto; display:block;">
+  </video>
+</div>
